@@ -1,0 +1,31 @@
+{
+  "experiment_id": "car-ab-v1",
+  "model": "car-price-rub",
+  "versions": {
+    "A": {
+      "model_uri": "models:/car-price-rub/1",
+      "registered_model": "car-price-rub",
+      "run_id": "bdf3bfeed00c42c282aceaa12c3a31a9",
+      "source_run": "run_20261223_114036_706629",
+      "source_sha256": "b114bc3dc5b561ba2c5ce7601ac1e82b3d91b3e996c693f7e88bec9638cbe06c",
+      "stage": "Production",
+      "version": "1"
+    },
+    "B": {
+      "model_uri": "models:/car-price-rub/2",
+      "registered_model": "car-price-rub",
+      "run_id": "bf31d8b2720d4358a6dca98e197eb4f6",
+      "source_run": "20261223123830",
+      "source_sha256": "33fa8d1a785d94f3b9aaac2937659428de7d08df25d68dc74aed5bd3ba3ecfd7",
+      "stage": "Staging",
+      "version": "2"
+    }
+  },
+  "result_sha256": "34fe1907a547e4b2c480662b186789558364097af8838f932f4c319a410d954a",
+  "before": {
+    "A": "Production",
+    "B": "Staging"
+  },
+  "decision": "PROMOTE_B",
+  "verified_at": "2026-12-23T12:56:35.284021+00:00"
+}

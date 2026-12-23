@@ -1,0 +1,95 @@
+{
+    "baseline": {
+        "period_end": "2025-02-28",
+        "period_start": "2025-01-01",
+        "predictions_sha256": "c14a7089fb4268afba2c28d1de2008f365101c42bc0a6c88dcc17e554b6c3da2",
+        "rate": 0.1306016071816405,
+        "success_count": 27060,
+        "total": 207195
+    },
+    "created_at_utc": "2026-12-23T12:19:51.385633+00:00",
+    "decision": {
+        "allow_intermediate_testing": false,
+        "otherwise": "KEEP_A",
+        "promote_if": "p_value < 0.05 and rate_b > rate_a",
+        "require_complete_labels": true,
+        "require_unique_ids": true,
+        "require_version_match": true,
+        "single_final_analysis": true
+    },
+    "design": "two_independent_proportions",
+    "environment": {
+        "numpy": "1.26.4",
+        "pandas": "2.1.4",
+        "scipy": "1.11.4"
+    },
+    "experiment_id": "car-ab-v1",
+    "hypotheses": {
+        "H0": "pA = pB",
+        "H1": "pA != pB"
+    },
+    "metric": {
+        "actual_price_source": "historical_listing",
+        "formula": "abs(prediction-actual_price)<=0.15*actual_price",
+        "name": "HitRate_15",
+        "reaction": "simulated",
+        "tolerance": 0.15
+    },
+    "models": {
+        "A": {
+            "model_uri": "models:/car-price-rub/1",
+            "registered_model": "car-price-rub",
+            "run_id": "bdf3bfeed00c42c282aceaa12c3a31a9",
+            "source_run": "run_20261223_114036_706629",
+            "source_sha256": "b114bc3dc5b561ba2c5ce7601ac1e82b3d91b3e996c693f7e88bec9638cbe06c",
+            "stage": "Production",
+            "version": "1"
+        },
+        "B": {
+            "model_uri": "models:/car-price-rub/2",
+            "registered_model": "car-price-rub",
+            "run_id": "bf31d8b2720d4358a6dca98e197eb4f6",
+            "source_run": "20261223123830",
+            "source_sha256": "33fa8d1a785d94f3b9aaac2937659428de7d08df25d68dc74aed5bd3ba3ecfd7",
+            "stage": "Staging",
+            "version": "2"
+        }
+    },
+    "protocol": "12.1.1",
+    "registry_snapshot_sha256": "29e464c412b94b78f023538d270e64cdcc004796c7a146de67546273a0da4931",
+    "statistics": {
+        "alpha": 0.05,
+        "confidence_interval": "newcombe_wilson",
+        "confidence_level": 0.95,
+        "estimated_power_baseline": 0.9741842934477392,
+        "estimated_power_conservative": 0.8074304194325572,
+        "expected_rate_b": 0.18060160718164048,
+        "mde_absolute": 0.05,
+        "method": "two_sided_pooled_z_test",
+        "planned_per_group": 1600,
+        "planned_total": 3200,
+        "rare_event_fallback": "two_sided_fisher_exact",
+        "rare_event_threshold": 5,
+        "reserve_per_group": 30,
+        "sample_per_group_baseline": 824,
+        "sample_per_group_conservative": 1570,
+        "target_power": 0.8,
+        "z_alpha": 1.959963984540054,
+        "z_power": 0.8416212335729143
+    },
+    "status": "PLANNED",
+    "traffic": {
+        "accelerated_replay": true,
+        "block_size": 20,
+        "daily_traffic": 400,
+        "duration_days": 8,
+        "historical_period": "2025-05",
+        "random_seed": 42,
+        "share_a": 0.5,
+        "share_b": 0.5,
+        "simulated_end_exclusive": "2025-05-09T00:00:00+05:00",
+        "simulated_start": "2025-05-01T00:00:00+05:00",
+        "source_role": "ab_test"
+    },
+    "unit": "unique_listing"
+}

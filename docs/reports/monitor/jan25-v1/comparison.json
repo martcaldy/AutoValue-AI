@@ -1,0 +1,91 @@
+{
+  "window": "jan25-v1",
+  "manifest": "3a6f464ced391a6bc2d4c8ca28d76fe084c8165d850c61f849e2263485e9d326",
+  "production": "2",
+  "already_staged": false,
+  "train_rows": 106314,
+  "validation_rows": 100881,
+  "winner": "MLP_F",
+  "metrics": {
+    "MLP_F": {
+      "MAE": 160424.06673376902,
+      "RMSE": 640243.3677673809,
+      "R2": 0.865018190154302,
+      "MedAPE": 13.273153606647753,
+      "HitRate_10": 39.1590091295685,
+      "HitRate_15": 54.92015344812204,
+      "HitRate_20": 67.09489398400095,
+      "NonPositiveRate": 0.0,
+      "Count": 100881,
+      "Bias": -2296.8620913419204,
+      "UnderpredictionRate": 49.05383570741765,
+      "MedianActualPrice": 650000.0,
+      "MedianPredictedPrice": 651252.6886490419,
+      "NonPositiveCount": 0
+    },
+    "LightGBMLog": {
+      "MAE": 161511.3093480473,
+      "RMSE": 658773.6895932434,
+      "R2": 0.8570916641992201,
+      "MedAPE": 13.539021849898639,
+      "HitRate_10": 38.52261575519672,
+      "HitRate_15": 54.18364211298461,
+      "HitRate_20": 66.56753997283928,
+      "NonPositiveRate": 0.0,
+      "Count": 100881,
+      "Bias": -15975.424581542322,
+      "UnderpredictionRate": 49.79332084336991,
+      "MedianActualPrice": 650000.0,
+      "MedianPredictedPrice": 647370.4990798137,
+      "NonPositiveCount": 0
+    },
+    "RidgeLog": {
+      "MAE": 178937.74721939195,
+      "RMSE": 764543.5316331568,
+      "R2": 0.8075182728783781,
+      "MedAPE": 13.805915471137489,
+      "HitRate_10": 37.973453871393026,
+      "HitRate_15": 53.391619829303835,
+      "HitRate_20": 65.4047838542441,
+      "NonPositiveRate": 0.0,
+      "Count": 100881,
+      "Bias": -28299.496695399535,
+      "UnderpredictionRate": 50.019329705296336,
+      "MedianActualPrice": 650000.0,
+      "MedianPredictedPrice": 638472.507622148,
+      "NonPositiveCount": 0
+    }
+  },
+  "production_metrics": {
+    "MAE": 155732.84287864534,
+    "RMSE": 659648.015632096,
+    "R2": 0.8567120758911344,
+    "MedAPE": 13.275216732145614,
+    "HitRate_10": 39.27696989522308,
+    "HitRate_15": 55.10948543333234,
+    "HitRate_20": 67.2178110843469,
+    "NonPositiveRate": 0.0,
+    "Count": 100881,
+    "Bias": -51744.25156094934,
+    "UnderpredictionRate": 57.38146925585591,
+    "MedianActualPrice": 650000.0,
+    "MedianPredictedPrice": 626544.99734962,
+    "NonPositiveCount": 0
+  },
+  "quality_pass": false,
+  "seed": 42,
+  "sha256": "c43e255ca4062a6e13f5afd8585aac4ebcd7963b04fd487f9a62f229c6d8559e",
+  "first_prediction": {
+    "MLP_F": 3153228.2143468726,
+    "LightGBMLog": 3225487.7460604506,
+    "RidgeLog": 3612600.198614036
+  },
+  "simulated_trigger": true,
+  "training_data": "2025-01",
+  "validation_data": "2025-02",
+  "cv_mae": {
+    "MLP_F": 157616.959084,
+    "LightGBMLog": 162710.237457,
+    "RidgeLog": 180589.405795
+  }
+}

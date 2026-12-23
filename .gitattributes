@@ -1,0 +1,3 @@
+# Experimental manifests include hashes of the exact file bytes.
+* -text
+*.png binary

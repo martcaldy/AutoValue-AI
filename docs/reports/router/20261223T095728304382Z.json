@@ -1,0 +1,237 @@
+{
+  "run": "20261223T095728304382Z",
+  "health": {
+    "mode": "synthetic",
+    "model": "car-price-rub",
+    "versions": {
+      "A": "1",
+      "B": "2"
+    }
+  },
+  "series": [
+    {
+      "stats": {
+        "experiment_id": "demo-50-20261223T095728304382Z",
+        "groups": [
+          {
+            "arm": "A",
+            "hits": 0,
+            "labels": 10,
+            "predictions": 10,
+            "users": 10,
+            "version": "1"
+          },
+          {
+            "arm": "B",
+            "hits": 10,
+            "labels": 10,
+            "predictions": 10,
+            "users": 10,
+            "version": "2"
+          }
+        ],
+        "pending": 0,
+        "synthetic": true,
+        "users": 20
+      },
+      "examples": {
+        "A": {
+          "input": {
+            "experiment_id": "demo-50-20261223T095728304382Z",
+            "request_id": "req-00",
+            "user_id": "user-00",
+            "car": {
+              "brand": "toyota",
+              "model": "Camry",
+              "made": 2018,
+              "km": 85000,
+              "region": "Свердловская область",
+              "date": "2025-01-15",
+              "transmission": "automatic",
+              "body": "sedan",
+              "engine": "petrol",
+              "drive": "front",
+              "power": 181,
+              "liters": 2.5,
+              "steering": "left"
+            },
+            "share_a": 50
+          },
+          "prediction": {
+            "experiment_id": "demo-50-20261223T095728304382Z",
+            "group": "A",
+            "latency_ms": 230.529,
+            "price_rub": 1520575.51,
+            "request_id": "req-00",
+            "synthetic": true,
+            "version": "1"
+          },
+          "synthetic_price": 2100000,
+          "feedback": {
+            "error_rub": -579424.49,
+            "experiment_id": "demo-50-20261223T095728304382Z",
+            "group": "A",
+            "request_id": "req-00",
+            "simulated_hit": false,
+            "synthetic": true,
+            "version": "1"
+          }
+        },
+        "B": {
+          "input": {
+            "experiment_id": "demo-50-20261223T095728304382Z",
+            "request_id": "req-01",
+            "user_id": "user-01",
+            "car": {
+              "brand": "toyota",
+              "model": "Camry",
+              "made": 2018,
+              "km": 86500,
+              "region": "Свердловская область",
+              "date": "2025-01-15",
+              "transmission": "automatic",
+              "body": "sedan",
+              "engine": "petrol",
+              "drive": "front",
+              "power": 181,
+              "liters": 2.5,
+              "steering": "left"
+            },
+            "share_a": 50
+          },
+          "prediction": {
+            "experiment_id": "demo-50-20261223T095728304382Z",
+            "group": "B",
+            "latency_ms": 229.346,
+            "price_rub": 1992323.84,
+            "request_id": "req-01",
+            "synthetic": true,
+            "version": "2"
+          },
+          "synthetic_price": 2091000,
+          "feedback": {
+            "error_rub": -98676.16,
+            "experiment_id": "demo-50-20261223T095728304382Z",
+            "group": "B",
+            "request_id": "req-01",
+            "simulated_hit": true,
+            "synthetic": true,
+            "version": "2"
+          }
+        }
+      }
+    },
+    {
+      "stats": {
+        "experiment_id": "demo-70-20261223T095728304382Z",
+        "groups": [
+          {
+            "arm": "A",
+            "hits": 0,
+            "labels": 14,
+            "predictions": 14,
+            "users": 14,
+            "version": "1"
+          },
+          {
+            "arm": "B",
+            "hits": 6,
+            "labels": 6,
+            "predictions": 6,
+            "users": 6,
+            "version": "2"
+          }
+        ],
+        "pending": 0,
+        "synthetic": true,
+        "users": 20
+      },
+      "examples": {
+        "A": {
+          "input": {
+            "experiment_id": "demo-70-20261223T095728304382Z",
+            "request_id": "req-00",
+            "user_id": "user-00",
+            "car": {
+              "brand": "toyota",
+              "model": "Camry",
+              "made": 2018,
+              "km": 85000,
+              "region": "Свердловская область",
+              "date": "2025-01-15",
+              "transmission": "automatic",
+              "body": "sedan",
+              "engine": "petrol",
+              "drive": "front",
+              "power": 181,
+              "liters": 2.5,
+              "steering": "left"
+            },
+            "share_a": 70
+          },
+          "prediction": {
+            "experiment_id": "demo-70-20261223T095728304382Z",
+            "group": "A",
+            "latency_ms": 217.531,
+            "price_rub": 1520575.51,
+            "request_id": "req-00",
+            "synthetic": true,
+            "version": "1"
+          },
+          "synthetic_price": 2100000,
+          "feedback": {
+            "error_rub": -579424.49,
+            "experiment_id": "demo-70-20261223T095728304382Z",
+            "group": "A",
+            "request_id": "req-00",
+            "simulated_hit": false,
+            "synthetic": true,
+            "version": "1"
+          }
+        },
+        "B": {
+          "input": {
+            "experiment_id": "demo-70-20261223T095728304382Z",
+            "request_id": "req-03",
+            "user_id": "user-03",
+            "car": {
+              "brand": "toyota",
+              "model": "Camry",
+              "made": 2018,
+              "km": 89500,
+              "region": "Свердловская область",
+              "date": "2025-01-15",
+              "transmission": "automatic",
+              "body": "sedan",
+              "engine": "petrol",
+              "drive": "front",
+              "power": 181,
+              "liters": 2.5,
+              "steering": "left"
+            },
+            "share_a": 70
+          },
+          "prediction": {
+            "experiment_id": "demo-70-20261223T095728304382Z",
+            "group": "B",
+            "latency_ms": 220.241,
+            "price_rub": 1992157.35,
+            "request_id": "req-03",
+            "synthetic": true,
+            "version": "2"
+          },
+          "synthetic_price": 2073000,
+          "feedback": {
+            "error_rub": -80842.65,
+            "experiment_id": "demo-70-20261223T095728304382Z",
+            "group": "B",
+            "request_id": "req-03",
+            "simulated_hit": true,
+            "synthetic": true,
+            "version": "2"
+          }
+        }
+      }
+    }
+  ]
+}

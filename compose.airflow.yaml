@@ -1,0 +1,39 @@
+﻿name: autovalue-ai
+
+services:
+
+  airflow:
+
+    image: apache/airflow:2.10.5-python3.11
+
+    command: standalone
+
+    ports:
+      - "127.0.0.1:8095:8080"
+
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/autovalue/dags
+
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "true"
+
+      AIRFLOW__WEBSERVER__WORKERS: "1"
+
+      AIRFLOW__SCHEDULER__PARSING_PROCESSES: "1"
+
+    volumes:
+      - airflow_home:/opt/airflow
+      - ./dags:/opt/autovalue/dags:ro
+
+    healthcheck:
+      test: ["CMD", "python", "-c", "import json,sys; from urllib.request import urlopen; h=json.load(urlopen('http://127.0.0.1:8080/health',timeout=5)); sys.exit(not all(h[k]['status']=='healthy' for k in ('metadatabase','scheduler')))"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 90s
+
+volumes:
+  airflow_home:

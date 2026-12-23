@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-12-23T14:23:35.140975",
+  "protocol": "10.1.1",
+  "tracking_uri": "http://127.0.0.1:5055",
+  "mlflow_version": "2.22.5",
+  "experiment": "AutoValue-AI",
+  "verify_only": true,
+  "models": {
+    "A": {
+      "role": "A",
+      "registered_model": "car-price-rub",
+      "version": "1",
+      "stage": "Production",
+      "run_id": "bdf3bfeed00c42c282aceaa12c3a31a9",
+      "source_run": "run_20261223_114036_706629",
+      "source_sha256": "b114bc3dc5b561ba2c5ce7601ac1e82b3d91b3e996c693f7e88bec9638cbe06c",
+      "model_uri": "models:/car-price-rub/1",
+      "checked_rows": 207195,
+      "max_reload_diff_rub": 0.0,
+      "MAE": 323497.66914163495,
+      "HitRate_15": 13.060160718164049,
+      "EKB_MAE": 300370.6206571796
+    },
+    "B": {
+      "role": "B",
+      "registered_model": "car-price-rub",
+      "version": "2",
+      "stage": "Staging",
+      "run_id": "bf31d8b2720d4358a6dca98e197eb4f6",
+      "source_run": "20261223123830",
+      "source_sha256": "33fa8d1a785d94f3b9aaac2937659428de7d08df25d68dc74aed5bd3ba3ecfd7",
+      "model_uri": "models:/car-price-rub/2",
+      "checked_rows": 207195,
+      "max_reload_diff_rub": 0.0,
+      "MAE": 158920.38049430138,
+      "HitRate_15": 53.923115905306595,
+      "EKB_MAE": 142798.54682312158
+    }
+  }
+}

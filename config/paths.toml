@@ -1,0 +1,11 @@
+# Пути относительно каталога, содержащего config/
+[paths]
+raw = "data/raw"
+interim = "data/interim"
+processed = "data/processed"
+external = "data/external"
+models = "models"
+artifacts = "artifacts"
+logs = "logs"
+reports = "docs/reports"
+screenshots = "docs/screenshots"

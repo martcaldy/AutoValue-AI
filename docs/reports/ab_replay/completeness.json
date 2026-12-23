@@ -1,0 +1,196 @@
+{
+  "counts": {
+    "A": 1600,
+    "B": 1600
+  },
+  "observations": 3200,
+  "labels": 3200,
+  "blocks": 160,
+  "records_sha256": "24811ed2fee876a630310224a07742b8a94002fbb31079fea8f0697a55d6be02",
+  "events": [
+    {
+      "created_at": "2026-12-23T12:45:46.373402+00:00",
+      "endpoint": "/predict",
+      "experiment_id": "car-ab-v1",
+      "request_id": "0",
+      "status": 200,
+      "duration_ms": 513.1869000033475,
+      "result": "batch"
+    },
+    {
+      "created_at": "2026-12-23T12:45:46.897143+00:00",
+      "endpoint": "/predict",
+      "experiment_id": "car-ab-v1",
+      "request_id": "400",
+      "status": 200,
+      "duration_ms": 484.51069998554885,
+      "result": "batch"
+    },
+    {
+      "created_at": "2026-12-23T12:45:47.392283+00:00",
+      "endpoint": "/predict",
+      "experiment_id": "car-ab-v1",
+      "request_id": "800",
+      "status": 200,
+      "duration_ms": 512.8354000044055,
+      "result": "batch"
+    },
+    {
+      "created_at": "2026-12-23T12:45:47.914233+00:00",
+      "endpoint": "/predict",
+      "experiment_id": "car-ab-v1",
+      "request_id": "1200",
+      "status": 200,
+      "duration_ms": 506.25350000336766,
+      "result": "batch"
+    },
+    {
+      "created_at": "2026-12-23T12:45:48.431205+00:00",
+      "endpoint": "/predict",
+      "experiment_id": "car-ab-v1",
+      "request_id": "1600",
+      "status": 200,
+      "duration_ms": 526.1937000032049,
+      "result": "batch"
+    },
+    {
+      "created_at": "2026-12-23T12:45:48.967724+00:00",
+      "endpoint": "/predict",
+      "experiment_id": "car-ab-v1",
+      "request_id": "2000",
+      "status": 200,
+      "duration_ms": 546.5629999816883,
+      "result": "batch"
+    },
+    {
+      "created_at": "2026-12-23T12:45:49.524443+00:00",
+      "endpoint": "/predict",
+      "experiment_id": "car-ab-v1",
+      "request_id": "2400",
+      "status": 200,
+      "duration_ms": 535.3646999865305,
+      "result": "batch"
+    },
+    {
+      "created_at": "2026-12-23T12:45:50.070011+00:00",
+      "endpoint": "/predict",
+      "experiment_id": "car-ab-v1",
+      "request_id": "2800",
+      "status": 200,
+      "duration_ms": 847.5038000033237,
+      "result": "batch"
+    },
+    {
+      "created_at": "2026-12-23T12:45:50.957560+00:00",
+      "endpoint": "/feedback",
+      "experiment_id": "car-ab-v1",
+      "request_id": "0",
+      "status": 200,
+      "duration_ms": 64.81730000814423,
+      "result": "batch"
+    },
+    {
+      "created_at": "2026-12-23T12:45:51.030037+00:00",
+      "endpoint": "/feedback",
+      "experiment_id": "car-ab-v1",
+      "request_id": "400",
+      "status": 200,
+      "duration_ms": 83.9603999920655,
+      "result": "batch"
+    },
+    {
+      "created_at": "2026-12-23T12:45:51.143036+00:00",
+      "endpoint": "/feedback",
+      "experiment_id": "car-ab-v1",
+      "request_id": "800",
+      "status": 200,
+      "duration_ms": 72.83400002052076,
+      "result": "batch"
+    },
+    {
+      "created_at": "2026-12-23T12:45:51.236251+00:00",
+      "endpoint": "/feedback",
+      "experiment_id": "car-ab-v1",
+      "request_id": "1200",
+      "status": 200,
+      "duration_ms": 80.08270000573248,
+      "result": "batch"
+    },
+    {
+      "created_at": "2026-12-23T12:45:51.346230+00:00",
+      "endpoint": "/feedback",
+      "experiment_id": "car-ab-v1",
+      "request_id": "1600",
+      "status": 200,
+      "duration_ms": 81.8763000133913,
+      "result": "batch"
+    },
+    {
+      "created_at": "2026-12-23T12:45:51.435871+00:00",
+      "endpoint": "/feedback",
+      "experiment_id": "car-ab-v1",
+      "request_id": "2000",
+      "status": 200,
+      "duration_ms": 82.47839999967255,
+      "result": "batch"
+    },
+    {
+      "created_at": "2026-12-23T12:45:51.548981+00:00",
+      "endpoint": "/feedback",
+      "experiment_id": "car-ab-v1",
+      "request_id": "2400",
+      "status": 200,
+      "duration_ms": 99.83520000241697,
+      "result": "batch"
+    },
+    {
+      "created_at": "2026-12-23T12:45:51.656112+00:00",
+      "endpoint": "/feedback",
+      "experiment_id": "car-ab-v1",
+      "request_id": "2800",
+      "status": 200,
+      "duration_ms": 263.39000000734814,
+      "result": "batch"
+    }
+  ],
+  "experiment_id": "car-ab-v1",
+  "plan_sha256": "eab6e6b6df7f3932cf0630169d0fab35a0127cabcdf140d3b5b3b3b30836363b",
+  "manifest_sha256": "3a6f464ced391a6bc2d4c8ca28d76fe084c8165d850c61f849e2263485e9d326",
+  "models": {
+    "A": {
+      "model_uri": "models:/car-price-rub/1",
+      "registered_model": "car-price-rub",
+      "run_id": "bdf3bfeed00c42c282aceaa12c3a31a9",
+      "source_run": "run_20261223_114036_706629",
+      "source_sha256": "b114bc3dc5b561ba2c5ce7601ac1e82b3d91b3e996c693f7e88bec9638cbe06c",
+      "stage": "Production",
+      "version": "1"
+    },
+    "B": {
+      "model_uri": "models:/car-price-rub/2",
+      "registered_model": "car-price-rub",
+      "run_id": "bf31d8b2720d4358a6dca98e197eb4f6",
+      "source_run": "20261223123830",
+      "source_sha256": "33fa8d1a785d94f3b9aaac2937659428de7d08df25d68dc74aed5bd3ba3ecfd7",
+      "stage": "Staging",
+      "version": "2"
+    }
+  },
+  "traffic": {
+    "accelerated_replay": true,
+    "block_size": 20,
+    "daily_traffic": 400,
+    "duration_days": 8,
+    "historical_period": "2025-05",
+    "random_seed": 42,
+    "share_a": 0.5,
+    "share_b": 0.5,
+    "simulated_end_exclusive": "2025-05-09T00:00:00+05:00",
+    "simulated_start": "2025-05-01T00:00:00+05:00",
+    "source_role": "ab_test"
+  },
+  "closed_at": "2026-12-23T12:45:52.031629+00:00",
+  "status": "COLLECTED",
+  "reaction": "simulated_hit",
+  "price_source": "historical_listing"
+}
